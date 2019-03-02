@@ -1,6 +1,6 @@
-# Overview
+## Overview
 
-# Detailed Options
+## Detailed Options
 
 ### Bayesian method analysis type
 --bayes
