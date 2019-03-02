@@ -3,23 +3,23 @@
 ## Detailed Options
 
 ### Bayesian method analysis type
---bayes
---ppbayes
+--bayes   
+--ppbayes   
 
 ### Data processing
---preprocess
---compress
+--preprocess   
+--compress   
 
 ### Input
---bfile
---pheno
+--bfile   
+--pheno   
 
 ### Output
---mcmc-samples
---out
+--mcmc-samples   
+--out   
 
 ### MCMC control options
---chain-length
---burn-in
---thin
---seed
+--chain-length   
+--burn-in   
+--thin   
+--seed  
