@@ -1,5 +1,5 @@
 ## BayesR
 
-## BayesG
+## BayesRR
 
 ## BayesW
