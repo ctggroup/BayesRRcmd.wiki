@@ -1,4 +1,4 @@
-Welcome to the BayesRRcmd wiki!
+Welcome to the BayesRPlus wiki!
 
 For instructions on installation of the software see the README.
 
